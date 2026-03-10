@@ -1,0 +1,12 @@
+com\alura\forohub\dto\DatosAutenticacion.class
+com\alura\forohub\infra\ManejadorErrores$DatosValidacion.class
+com\alura\forohub\infra\SpringDocConfig.class
+com\alura\forohub\model\Curso.class
+com\alura\forohub\model\StatusTopico.class
+com\alura\forohub\infra\ManejadorErrores.class
+com\alura\forohub\infra\ManejadorErrores$DatosError.class
+com\alura\forohub\ForohubApplication.class
+com\alura\forohub\model\Usuario.class
+com\alura\forohub\model\Topico.class
+com\alura\forohub\repository\UsuarioRepository.class
+com\alura\forohub\controller\TopicoController.class
